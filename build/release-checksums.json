@@ -1,0 +1,28 @@
+{
+  "zingo": {
+    "version": "2.0.29 (206)",
+    "release_url": "https://github.com/zingolabs/zingo-pc/releases/download/zingo-pc-2.0.29-206/Zingo.PC-2.0.29-206-x64.zip",
+    "official_digest": "sha256:4b0cdbe31df3970254192d0850eff2c17a694bbb567f47c193751f02e68c3dd9",
+    "downloaded_sha256": "4b0cdbe31df3970254192d0850eff2c17a694bbb567f47c193751f02e68c3dd9",
+    "executed_exe_sha256": "38bc67df5307f20828b5a15db098e705d13a41deca4328007c2a732843160395"
+  },
+  "zecd": {
+    "release": "v0.10.0",
+    "source": "https://static.crates.io/crates/zecd/zecd-0.10.0.crate",
+    "published_archive_sha256": "7579db9d5f1b1b0517f561159e7924bd61a3f94820c81805cd5388cccb6bb23d",
+    "downloaded_archive_sha256": "7579db9d5f1b1b0517f561159e7924bd61a3f94820c81805cd5388cccb6bb23d",
+    "executed_windows_exe_sha256": "bf5c123d5d622b85960caccff19b7867e13f25cd24a68db4d84e86150a0bfc6d",
+    "tag_commit": "3a8a2ef813206c159e289116ed25ae2c641a698d",
+    "command": "cargo +1.99.0 build --locked --bin zecd -j 5",
+    "CARGO_PROFILE_DEV_DEBUG": 0,
+    "CARGO_INCREMENTAL": 0
+  },
+  "lightwalletd": {
+    "release": "v0.6.3",
+    "tag_commit": "becbf995922d54a778ca360bfc3c743677679ab1",
+    "windows_exe_sha256": "cb202dc8722dcec3de93012b66935f0ad25113d0d1758977b0382a33c9da318c",
+    "go": "1.27.4",
+    "build": "go build -mod=readonly -trimpath -p 3",
+    "grpc_self_reported_version": "v0.0.0.0-dev"
+  }
+}

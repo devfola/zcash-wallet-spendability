@@ -1,0 +1,8 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+(node:40428) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Error: failed to add input: Error: Cannot read slice out of bounds
+    at <pilot>\bin\old.cjs:406120:21
+    at async Promise.all (index 0)
+    at async <pilot>\bin\old.cjs:406109:9
+    at async main (<pilot>\bin\old.cjs:408847:18)

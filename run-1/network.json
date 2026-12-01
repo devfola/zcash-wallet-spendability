@@ -1,0 +1,154 @@
+{
+  "genesis": "029f11d80ef9765602235e1bc9727e3eb6ba20839319f761fee920d63401e327",
+  "getblockchaininfo": {
+    "chain": "test",
+    "blocks": 112,
+    "headers": 112,
+    "difficulty": 1.0,
+    "verificationprogress": 1.0,
+    "chainwork": 0,
+    "pruned": false,
+    "size_on_disk": 0,
+    "commitments": 0,
+    "bestblockhash": "fa79e42157bb79c25a0dcea5bc0f261eb3021aadc4004d0883967d9588c72bb2",
+    "estimatedheight": 19976688,
+    "chainSupply": {
+      "chainValue": 279.16666633,
+      "chainValueZat": 27916666633,
+      "monitored": true
+    },
+    "valuePools": [
+      {
+        "id": "transparent",
+        "chainValue": 245.66666735,
+        "chainValueZat": 24566666735,
+        "monitored": true
+      },
+      {
+        "id": "sprout",
+        "chainValue": 0.0,
+        "chainValueZat": 0,
+        "monitored": false
+      },
+      {
+        "id": "sapling",
+        "chainValue": 0.0,
+        "chainValueZat": 0,
+        "monitored": false
+      },
+      {
+        "id": "orchard",
+        "chainValue": 0.0,
+        "chainValueZat": 0,
+        "monitored": false
+      },
+      {
+        "id": "lockbox",
+        "chainValue": 33.49999898,
+        "chainValueZat": 3349999898,
+        "monitored": true
+      },
+      {
+        "id": "ironwood",
+        "chainValue": 0.0,
+        "chainValueZat": 0,
+        "monitored": false
+      }
+    ],
+    "upgrades": {
+      "5ba81b19": {
+        "name": "Overwinter",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "76b809bb": {
+        "name": "Sapling",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "2bb40e60": {
+        "name": "Blossom",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "f5b9230b": {
+        "name": "Heartwood",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "e9ff75a6": {
+        "name": "Canopy",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "c2d6d0b4": {
+        "name": "NU5",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "c8e71055": {
+        "name": "NU6",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "4dec4df0": {
+        "name": "NU6.1",
+        "activationheight": 4,
+        "status": "active"
+      },
+      "5437f330": {
+        "name": "NU6.2",
+        "activationheight": 4,
+        "status": "active"
+      },
+      "37a5165b": {
+        "name": "NU6.3",
+        "activationheight": 8,
+        "status": "active"
+      },
+      "77190ad9": {
+        "name": "NU7",
+        "activationheight": 12,
+        "status": "active"
+      }
+    },
+    "consensus": {
+      "chaintip": "77190ad9",
+      "nextblock": "77190ad9"
+    }
+  },
+  "node": {
+    "version": 7000000,
+    "subversion": "/Zebra:7.0.0-rc.0/",
+    "protocolversion": 170180,
+    "localservices": "0000000000000001",
+    "timeoffset": 0,
+    "connections": 0,
+    "networks": [
+      {
+        "name": "ipv4",
+        "limited": false,
+        "reachable": true,
+        "proxy": "",
+        "proxy_randomize_credentials": false
+      },
+      {
+        "name": "ipv6",
+        "limited": false,
+        "reachable": true,
+        "proxy": "",
+        "proxy_randomize_credentials": false
+      },
+      {
+        "name": "onion",
+        "limited": false,
+        "reachable": false,
+        "proxy": "",
+        "proxy_randomize_credentials": false
+      }
+    ],
+    "relayfee": 1e-06,
+    "localaddresses": [],
+    "warnings": ""
+  }
+}

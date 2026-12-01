@@ -1,0 +1,11 @@
+{
+  "name": "zcash-spendability-build-tools",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@noble/curves": "1.9.7",
+    "@noble/hashes": "1.8.0",
+    "bs58check": "4.0.0",
+    "esbuild": "0.25.12"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "commit": "4188cf33cfb4c6fec6fc9a1128380d0a6aadec02",
+  "lock_sha256": "335b32405168b21d48d00428aad585a2311d395389552f373225a3ce9bb1d53b",
+  "pnpm": "10.30.3",
+  "node": "22.23.4",
+  "esbuild": "0.25.12",
+  "source_inputs": 1962,
+  "source_entry": "upstream/fixed/packages/hdwallet-native/src/bitcoin.ts",
+  "direct_bitcoinjs_import": "tools/v-fixed/@shapeshiftoss+bitcoinjs-li_5c2d4cc65397718fbd65a42dbc835187/node_modules/@shapeshiftoss/bitcoinjs-lib/src/esm/index.js",
+  "fork_version": "7.0.0-shapeshift.3",
+  "fork_manifest_sha256": "d04418590f1d21e6339ad771b2ee5d2545fc66f6e5a8c70e70ef0fe7673c2546",
+  "fork_transaction_sha256": "da3787c5a702b852e34d8b6f6fd193ed3cf5240aa0d2e4c63d788ffd790735e1",
+  "bundle_sha256": "c9dabe2c8de9cff93bc814b266df49dfb9b1488dcff1fde538ba71a5a0b97aab",
+  "install_receipt": [
+    "Scope: 2 of 37 workspace projects",
+    "Lockfile is up to date, resolution step is skipped",
+    "Progress: resolved 3224, reused 3063, downloaded 1, added 3224, done",
+    "Done in 8m 45.8s using pnpm v10.30.3"
+  ],
+  "package_manager_flags": [
+    "--filter",
+    "@shapeshiftoss/hdwallet-native...",
+    "install",
+    "--frozen-lockfile",
+    "--ignore-scripts",
+    "--config.node-linker=isolated",
+    "--config.manage-package-manager-versions=false"
+  ]
+}

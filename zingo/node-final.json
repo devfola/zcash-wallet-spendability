@@ -1,0 +1,156 @@
+{
+  "observed_utc": "2026-12-01T05:34:52.572+00:00",
+  "network": {
+    "chain": "test",
+    "blocks": 149,
+    "headers": 149,
+    "difficulty": 1.0,
+    "verificationprogress": 1.0,
+    "chainwork": 0,
+    "pruned": false,
+    "size_on_disk": 0,
+    "commitments": 0,
+    "bestblockhash": "cc1d4f3101236ac4d2ebbaec0e06ec281a25673f82bbf84ea044c433c6f802bd",
+    "estimatedheight": 19976735,
+    "chainSupply": {
+      "chainValue": 356.24993954,
+      "chainValueZat": 35624993954,
+      "monitored": true
+    },
+    "valuePools": [
+      {
+        "id": "transparent",
+        "chainValue": 313.49994093,
+        "chainValueZat": 31349994093,
+        "monitored": true
+      },
+      {
+        "id": "sprout",
+        "chainValue": 0.0,
+        "chainValueZat": 0,
+        "monitored": false
+      },
+      {
+        "id": "sapling",
+        "chainValue": 0.0,
+        "chainValueZat": 0,
+        "monitored": false
+      },
+      {
+        "id": "orchard",
+        "chainValue": 0.0,
+        "chainValueZat": 0,
+        "monitored": false
+      },
+      {
+        "id": "lockbox",
+        "chainValue": 42.74999861,
+        "chainValueZat": 4274999861,
+        "monitored": true
+      },
+      {
+        "id": "ironwood",
+        "chainValue": 0.0,
+        "chainValueZat": 0,
+        "monitored": false
+      }
+    ],
+    "upgrades": {
+      "5ba81b19": {
+        "name": "Overwinter",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "76b809bb": {
+        "name": "Sapling",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "2bb40e60": {
+        "name": "Blossom",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "f5b9230b": {
+        "name": "Heartwood",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "e9ff75a6": {
+        "name": "Canopy",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "c2d6d0b4": {
+        "name": "NU5",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "c8e71055": {
+        "name": "NU6",
+        "activationheight": 1,
+        "status": "active"
+      },
+      "4dec4df0": {
+        "name": "NU6.1",
+        "activationheight": 4,
+        "status": "active"
+      },
+      "5437f330": {
+        "name": "NU6.2",
+        "activationheight": 4,
+        "status": "active"
+      },
+      "37a5165b": {
+        "name": "NU6.3",
+        "activationheight": 8,
+        "status": "active"
+      },
+      "77190ad9": {
+        "name": "NU7",
+        "activationheight": 12,
+        "status": "active"
+      }
+    },
+    "consensus": {
+      "chaintip": "77190ad9",
+      "nextblock": "77190ad9"
+    }
+  },
+  "deposit_txid": "8ebe067eccef93a78601b5eaf06e4d169e5a50371e7084215374e58f81f78e05",
+  "deposit_vout": 1,
+  "deposit_still_unspent": {
+    "bestblock": "cc1d4f3101236ac4d2ebbaec0e06ec281a25673f82bbf84ea044c433c6f802bd",
+    "confirmations": 37,
+    "value": 0.0101,
+    "scriptPubKey": {
+      "asm": "OP_DUP OP_HASH160 f8cab929414d440cb46736e61c2e6143caf17363 OP_EQUALVERIFY OP_CHECKSIG",
+      "hex": "76a914f8cab929414d440cb46736e61c2e6143caf1736388ac",
+      "reqSigs": 1,
+      "type": "pubkeyhash",
+      "addresses": [
+        "tmYPqmCvWy8uF48HsVFE6MP2Q5pi3aJSbdd"
+      ]
+    },
+    "version": 5,
+    "coinbase": false
+  },
+  "recipient": "tmWsA5fMmTx8S7VWnrWoMQFENksQqoBCaUU",
+  "recipient_validation": {
+    "validateaddress": {
+      "isvalid": true,
+      "address": "tmWsA5fMmTx8S7VWnrWoMQFENksQqoBCaUU",
+      "isscript": false
+    },
+    "getaddressbalance": {
+      "balance": 0,
+      "received": 0
+    },
+    "address_forms": {
+      "regtest": "tmWsA5fMmTx8S7VWnrWoMQFENksQqoBCaUU",
+      "native": "t1f2QkpsN5HcvyFKMBnVcYaZd9tL2DEM6T8",
+      "script": "76a914e804fe73aa77f6ffbdfe987af6d38ff8242235d288ac"
+    }
+  },
+  "mempool": []
+}

@@ -1,0 +1,229 @@
+{
+  "observed_utc": "2026-12-01T05:34:35.9833547Z",
+  "application": "Zingo PC 2.0.29 (206)",
+  "screen": "payment-settled",
+  "visible_controls": [
+    {
+      "role": "Button",
+      "name": "File",
+      "enabled": true
+    },
+    {
+      "role": "Button",
+      "name": "Wallet",
+      "enabled": true
+    },
+    {
+      "role": "Button",
+      "name": "Settings",
+      "enabled": true
+    },
+    {
+      "role": "Button",
+      "name": "Help",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "Zingo PC v",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "2.0.29 (206)",
+      "enabled": true
+    },
+    {
+      "role": "Image",
+      "name": "logo",
+      "enabled": true
+    },
+    {
+      "role": "Hyperlink",
+      "name": "Dashboard",
+      "enabled": true
+    },
+    {
+      "role": "Hyperlink",
+      "name": "Send",
+      "enabled": true
+    },
+    {
+      "role": "Hyperlink",
+      "name": "Receive",
+      "enabled": true
+    },
+    {
+      "role": "Hyperlink",
+      "name": "History",
+      "enabled": true
+    },
+    {
+      "role": "Hyperlink",
+      "name": "Messages",
+      "enabled": true
+    },
+    {
+      "role": "Hyperlink",
+      "name": "Address Book",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "149",
+      "enabled": true
+    },
+    {
+      "role": "Button",
+      "name": "Nym mixnet settings",
+      "enabled": true
+    },
+    {
+      "role": "Button",
+      "name": "Active server health",
+      "enabled": true
+    },
+    {
+      "role": "Image",
+      "name": "This server is answering.",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "All Funds",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "TAZ",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "0.0101",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "Spendable Funds",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "TAZ",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "0",
+      "enabled": true
+    },
+    {
+      "role": "Button",
+      "name": "Shield Transparent Balance (Fee: 0.00015)",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "Transparent funds cannot be spent. Shielding moves them into your own shielded balance, not to anyone else.",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "This send will travel over clearnet — the Nym mixnet is off for this session.",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "Send",
+      "enabled": true
+    },
+    {
+      "role": "Button",
+      "name": "Add recipient",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "To",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "Invalid Address",
+      "enabled": true
+    },
+    {
+      "role": "Edit",
+      "name": "Recipient address",
+      "enabled": true,
+      "value": "tmWsA5fMmTx8S7VWnrWoMQFENksQqoBCaUU"
+    },
+    {
+      "role": "Button",
+      "name": "Clear recipient",
+      "enabled": true
+    },
+    {
+      "role": "Button",
+      "name": "Scan a QR code",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "Amount",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "Amount Exceeds Balance",
+      "enabled": true
+    },
+    {
+      "role": "Spinner",
+      "name": "Amount",
+      "enabled": true,
+      "value": "0.01"
+    },
+    {
+      "role": "Button",
+      "name": "Set maximum amount",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "Memos only for Unified or Sapling addresses",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "Total",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "TAZ",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "0.01",
+      "enabled": true
+    },
+    {
+      "role": "Button",
+      "name": "Send",
+      "enabled": false
+    },
+    {
+      "role": "Button",
+      "name": "Clear",
+      "enabled": true
+    },
+    {
+      "role": "Text",
+      "name": "This send will travel over clearnet — the Nym mixnet is off for this session.",
+      "enabled": true
+    }
+  ]
+}

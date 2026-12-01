@@ -1,0 +1,27 @@
+{
+  "started_utc": "2026-12-01T05:30:24.149+00:00",
+  "tools": {
+    "node": {
+      "version": "v22.23.4",
+      "sha256": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f"
+    },
+    "zebrad": {
+      "version": "zebrad 7.0.0-rc.0",
+      "sha256": "922fc01352996e9cc79d7c0019ac991a5c8141335825e3facebac7a5935cdb33"
+    },
+    "zecd": {
+      "version": "zecd 0.10.0",
+      "sha256": "bf5c123d5d622b85960caccff19b7867e13f25cd24a68db4d84e86150a0bfc6d"
+    }
+  },
+  "signers": {
+    "old": "c89acc64748f6c5479bce2b8e394a6da3cf35eb3",
+    "fixed": "4188cf33cfb4c6fec6fc9a1128380d0a6aadec02",
+    "zecd": "3a8a2ef813206c159e289116ed25ae2c641a698d"
+  },
+  "signer_bundles": {
+    "old": "cde3604dcd4ba0f285e881cab171da1d9ff70ebb6395bf91cb12c8229d88dd70",
+    "fixed": "c9dabe2c8de9cff93bc814b266df49dfb9b1488dcff1fde538ba71a5a0b97aab",
+    "funding": "5f60db82ff7b25cbad060271e409ef4c175c0dbb3c57823bfa09bca55c181002"
+  }
+}

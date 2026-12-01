@@ -1,0 +1,9 @@
+{
+  "bin/fixed.cjs": "c9dabe2c8de9cff93bc814b266df49dfb9b1488dcff1fde538ba71a5a0b97aab",
+  "bin/funding.cjs": "5f60db82ff7b25cbad060271e409ef4c175c0dbb3c57823bfa09bca55c181002",
+  "bin/lightwalletd.exe": "cb202dc8722dcec3de93012b66935f0ad25113d0d1758977b0382a33c9da318c",
+  "bin/node.exe": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+  "bin/old.cjs": "cde3604dcd4ba0f285e881cab171da1d9ff70ebb6395bf91cb12c8229d88dd70",
+  "bin/zebrad.exe": "922fc01352996e9cc79d7c0019ac991a5c8141335825e3facebac7a5935cdb33",
+  "bin/zecd.exe": "bf5c123d5d622b85960caccff19b7867e13f25cd24a68db4d84e86150a0bfc6d"
+}

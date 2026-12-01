@@ -1,0 +1,115 @@
+{
+  "observed_utc": "2026-12-01T05:11:11.721338Z",
+  "os": "Microsoft Windows NT 10.0.26300.0",
+  "architecture": "X64",
+  "path_inventory": [
+    {
+      "command": "git",
+      "on_path": true,
+      "executable": "git.exe"
+    },
+    {
+      "command": "docker",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "docker-compose",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "podman",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "wsl",
+      "on_path": true,
+      "executable": "wsl.exe"
+    },
+    {
+      "command": "node",
+      "on_path": true,
+      "executable": "node.exe"
+    },
+    {
+      "command": "npm",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "pnpm",
+      "on_path": true,
+      "executable": "pnpm.cmd"
+    },
+    {
+      "command": "python",
+      "on_path": true,
+      "executable": "python.exe"
+    },
+    {
+      "command": "cargo",
+      "on_path": true,
+      "executable": "cargo.exe"
+    },
+    {
+      "command": "go",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "zcash-cli",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "zcashd",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "zebrad",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "lightwalletd",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "zainod",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "zingo-cli",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "zecd",
+      "on_path": false,
+      "executable": null
+    },
+    {
+      "command": "zallet",
+      "on_path": false,
+      "executable": null
+    }
+  ],
+  "wsl_output": "The Windows Subsystem for Linux is not installed. You can install by running 'wsl.exe --install'.\r\n\r\n\r\nFor more information please visit https://aka.ms/wslinstall",
+  "git": "git version 2.53.0.windows.2",
+  "python": "Python 3.11.9",
+  "initial_node": "v24.22.3",
+  "initial_pnpm": "11.25.0",
+  "initial_cargo": "cargo 1.89.0 (c24e10642 2025-06-23)",
+  "existing_zebra": "zebrad 7.0.0-rc.0",
+  "existing_zebra_sha256": "922fc01352996e9cc79d7c0019ac991a5c8141335825e3facebac7a5935cdb33",
+  "existing_zebra_location": "Earlier local build, outside PATH",
+  "method": "Original PATH inventory rechecked. All additional tools were staged project-locally.",
+  "docker_standard_install_paths_present": [],
+  "docker_services": [],
+  "relevant_installed_apps": []
+}

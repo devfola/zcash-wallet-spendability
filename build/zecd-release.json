@@ -1,0 +1,30 @@
+{
+  "wallet": "zecd",
+  "release": "v0.10.0",
+  "published": "2026-11-24T17:33:47Z",
+  "official_source": "https://static.crates.io/crates/zecd/zecd-0.10.0.crate",
+  "archive_sha256": "7579db9d5f1b1b0517f561159e7924bd61a3f94820c81805cd5388cccb6bb23d",
+  "official_release": "https://github.com/zecrocks/zecd/releases/tag/v0.10.0",
+  "release_assets": [
+    {
+      "name": "SHA256SUMS",
+      "digest": "sha256:e3d3c297c9285a12392799fa58f430eb3fa6be74549688da86b8460f5ccb83af"
+    },
+    {
+      "name": "zecd-0.10.0-linux-amd64.tar.gz",
+      "digest": "sha256:8bde76277269e7975557055ca12e4342a2a68ab9b816b4d4fe98913ca722293c"
+    },
+    {
+      "name": "zecd-0.10.0-linux-arm64.tar.gz",
+      "digest": "sha256:c82bb701b47c57e84a8f1363f83790305ca9c6e28ad0e42fc81ea391339404e1"
+    },
+    {
+      "name": "zecd_0.10.0_amd64.deb",
+      "digest": "sha256:c8db88fb101cb4fcf466317eedfb215e2822046760f2cbd99032657115cdb185"
+    },
+    {
+      "name": "zecd_0.10.0_arm64.deb",
+      "digest": "sha256:948216b3809ad1fb531e983127d1573ac84a63cbcfd68f984c55d3735a2ceddf"
+    }
+  ]
+}

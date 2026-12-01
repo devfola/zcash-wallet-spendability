@@ -1,0 +1,78 @@
+[
+  {
+    "variant": "old",
+    "run": "run-1",
+    "node_version": 5,
+    "txid": "1471dc2e055005f80b25b7d078108723bba93ab118617c4d738fda4d31968a5d",
+    "method": "Transaction.fromHex",
+    "blockhash": "dbe79a527e1aefc526c83b528a7e0dc0086a736c60b44e19df1d584cf5294c37",
+    "returned_version": 5,
+    "transparent_outputs": 4
+  },
+  {
+    "variant": "old",
+    "run": "run-1",
+    "node_version": 6,
+    "txid": "db3b828acd055ff15e5a00964c5a0dd6af32065e9228fee4dbe07a33512fd6b6",
+    "method": "Transaction.fromHex",
+    "blockhash": "2fca4316c89504f66433c0ef4e21636986cfff6a496b3c2badc413b083443006",
+    "error": "Error: Cannot read slice out of bounds"
+  },
+  {
+    "variant": "old",
+    "run": "run-2",
+    "node_version": 5,
+    "txid": "8b54a9fbac3907a29b51921bf9d97118bf2dd6c0349c900f3d9c79d104f94f13",
+    "method": "Transaction.fromHex",
+    "blockhash": "37dc86b51f5a9d299a08d80528fc4ba9f019e89f30742601cd83fa48e4c0156e",
+    "returned_version": 5,
+    "transparent_outputs": 4
+  },
+  {
+    "variant": "old",
+    "run": "run-2",
+    "node_version": 6,
+    "txid": "966702258d1c17e91bc6e1f1549de5a3784f72e47f49ceda0f2be7e945dd274c",
+    "method": "Transaction.fromHex",
+    "blockhash": "4449fb0753bfab77ab026fd5d99369cccf2c00382358f323757b9007b3d91191",
+    "error": "Error: Cannot read slice out of bounds"
+  },
+  {
+    "variant": "fixed",
+    "run": "run-1",
+    "node_version": 5,
+    "txid": "1471dc2e055005f80b25b7d078108723bba93ab118617c4d738fda4d31968a5d",
+    "method": "Transaction.fromHex",
+    "blockhash": "dbe79a527e1aefc526c83b528a7e0dc0086a736c60b44e19df1d584cf5294c37",
+    "returned_version": 5,
+    "transparent_outputs": 4
+  },
+  {
+    "variant": "fixed",
+    "run": "run-1",
+    "node_version": 6,
+    "txid": "db3b828acd055ff15e5a00964c5a0dd6af32065e9228fee4dbe07a33512fd6b6",
+    "method": "Transaction.fromHex",
+    "blockhash": "2fca4316c89504f66433c0ef4e21636986cfff6a496b3c2badc413b083443006",
+    "error": "Error: Cannot read slice out of bounds"
+  },
+  {
+    "variant": "fixed",
+    "run": "run-2",
+    "node_version": 5,
+    "txid": "8b54a9fbac3907a29b51921bf9d97118bf2dd6c0349c900f3d9c79d104f94f13",
+    "method": "Transaction.fromHex",
+    "blockhash": "37dc86b51f5a9d299a08d80528fc4ba9f019e89f30742601cd83fa48e4c0156e",
+    "returned_version": 5,
+    "transparent_outputs": 4
+  },
+  {
+    "variant": "fixed",
+    "run": "run-2",
+    "node_version": 6,
+    "txid": "966702258d1c17e91bc6e1f1549de5a3784f72e47f49ceda0f2be7e945dd274c",
+    "method": "Transaction.fromHex",
+    "blockhash": "4449fb0753bfab77ab026fd5d99369cccf2c00382358f323757b9007b3d91191",
+    "error": "Error: Cannot read slice out of bounds"
+  }
+]
